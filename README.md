@@ -1,2 +1,2 @@
-# AdminApps
+# AdminApp
 Created with Wevlo
